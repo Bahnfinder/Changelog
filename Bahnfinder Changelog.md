@@ -1,10 +1,12 @@
 ## Version 6.2.10
 **Veröffentlicht:** 23.12.2026 16:18
 
-- Störungsmeldungen direkt in der App: Bei Problemen im DB Verkehrsnetz informiert dich Bahnfinder jetzt direkt: mit einem Hinweis beim App Start, einem Banner in den Einstellungen und einem Live Ticker mit allen Updates.
-- Stabiler bei Serverproblemen: Bahnfinder stellt deutlich weniger doppelte Anfragen und reagiert besser, wenn ein Verkehrsnetz vorübergehend nicht erreichbar ist.
-- Hinweis: Die Deutsche Bahn blockiert erneut Anfragen von Drittanbieter Apps. Abfahrten, Ankünfte und die Verbindungssuche im DB Verkehrsnetz sind deshalb vorübergehend nicht verfügbar. Bitte nutze bis dahin das Verkehrsnetz deiner Region. 
-- Danke, dass du Bahnfinder trotzdem nutzt!
+- Das DB Verkehrsnetz ist zurück! Abfahrten, Ankünfte, Fahrtverläufe und die Verbindungssuche funktionieren wieder, dank einer komplett neuen Datenquelle (ImTakt).
+- Automatische Umstellung: Deine Favoriten und dein Verlauf im DB Verkehrsnetz werden nach dem Update automatisch auf die neuen Haltestellen umgestellt. Vorher legt Bahnfinder ein Backup an.
+- Haltestellen selbst zuordnen: Falls eine Haltestelle nicht automatisch gefunden wird, bleibt sie erhalten und du kannst sie in den DB Einstellungen selbst zuordnen.
+- Zum Jahreswechsel gibt es wieder eine kleine Überraschung. Guten Rutsch!
+- Allgemeine Verbesserungen
+- Vielen Dank für deine Geduld in den letzten zwei Monaten!
 
 ## Version 6.2.9
 **Veröffentlicht:** 23.10.2026 04:51
